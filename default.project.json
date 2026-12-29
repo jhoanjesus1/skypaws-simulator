@@ -1,0 +1,83 @@
+{
+  "name": "SkyPawsSimulator",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "HUDConfig": {
+        "$path": "src/HUDConfig.luau"
+      },
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "Assets": {
+        "$className": "Folder",
+        "Pets": {
+          "$className": "Folder"
+        },
+        "Eggs": {
+          "$className": "Folder"
+        },
+        "Breakables": {
+          "$className": "Folder"
+        },
+        "Lures": {
+          "$className": "Folder"
+        },
+        "Props": {
+          "$className": "Folder"
+        },
+        "Islands": {
+          "$className": "Folder"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "MainHUD": {
+        "$path": "assets/ui/MainHUD.rbxmx"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$properties": {
+        "CharacterWalkSpeed": 22,
+        "CharacterJumpPower": 52,
+        "CameraMaxZoomDistance": 75
+      },
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "FilteringEnabled": true,
+        "Gravity": 196.2
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Ambient": [0.52, 0.57, 0.72],
+        "OutdoorAmbient": [0.64, 0.72, 0.86],
+        "Brightness": 2.7,
+        "ClockTime": 14.8,
+        "GeographicLatitude": 34,
+        "GlobalShadows": true,
+        "EnvironmentDiffuseScale": 0.72,
+        "EnvironmentSpecularScale": 0.65,
+        "ShadowSoftness": 0.35
+      }
+    }
+  }
+}

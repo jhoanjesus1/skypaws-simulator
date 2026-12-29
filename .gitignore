@@ -1,0 +1,28 @@
+# Local bundled binaries (install Rojo separately or via Rokit/Aftman)
+tools/
+
+# Rojo / Luau temp outputs
+sourcemap.json
+roblox-sourcemap-*.json
+roblox-build-*.rbxl
+*.rbxl.lock
+*.rbxlx.lock
+
+# Blender backups
+*.blend1
+*.blend2
+*.blend@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
